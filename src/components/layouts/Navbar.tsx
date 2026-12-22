@@ -1,14 +1,13 @@
 "use client";
 
-import { useLenis } from "lenis/react";
-import Link from "next/link";
-import { useEffect, useState } from "react";
-
 import PillButton from "@/components/common/PillButton";
 import ArrowUpRightIcon from "@/components/icons/ArrowUpRightIcon";
 import InstagramIcon from "@/components/icons/InstagramIcon";
 import TikTokIcon from "@/components/icons/TikTokIcon";
 import YouTubeIcon from "@/components/icons/YouTubeIcon";
+import { useLenis } from "lenis/react";
+import Link from "next/link";
+import { useEffect, useState } from "react";
 
 const socialLinks = [
     {
@@ -46,7 +45,6 @@ export default function Navbar() {
     const [isMenuOpen, setIsMenuOpen] = useState(false);
     const lenis = useLenis();
 
-    // Lock scrolling while the menu is open (only one effect should do this)
     useEffect(() => {
         if (!isMenuOpen) return;
 
@@ -78,7 +76,6 @@ export default function Navbar() {
         };
     }, []);
 
-    // Lenis ignores anchor clicks while stopped, so scroll after the menu has closed
     const goTo = (href: string) => {
         setIsMenuOpen(false);
         requestAnimationFrame(() => lenis?.scrollTo(href));

@@ -8,10 +8,10 @@ import localFont from "next/font/local";
 export const founders = localFont({
     src: [
         { path: "../../public/fonts/Light.otf", weight: "300" },
-        { path: "../../public/fonts/Regular.otf", weight: "400" },
-        { path: "../../public/fonts/Medium.otf", weight: "500" },
+        { path: "../../public/fonts/Regular.woff2", weight: "400" },
+        { path: "../../public/fonts/Medium.woff2", weight: "500" },
         { path: "../../public/fonts/Semibold.otf", weight: "600" },
-        { path: "../../public/fonts/Bold.otf", weight: "700" },
+        { path: "../../public/fonts/Bold.woff2", weight: "700" },
     ],
     variable: "--font-founders",
     display: "swap",

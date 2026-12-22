@@ -1,12 +1,28 @@
 @import "tailwindcss";
 
+@font-face {
+    font-family: "Founders Grotesk";
+    src: url("/fonts/Regular.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Founders Grotesk";
+    src: url("/fonts/Bold.woff2") format("woff2");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
 :root {
     --primary-color: #bf0008;
     --secondary-color: #320008;
+    --font-founders: "Founders Grotesk";
 }
-@theme {
-    --font-sans: var(--font-geist-sans);
-    --font-mono: var(--font-geist-mono);
+
+@theme inline {
     --color-primary: var(--primary-color);
     --color-secondary: var(--secondary-color);
     --font-sans: var(--font-founders), "Arial Narrow", sans-serif;
@@ -14,5 +30,5 @@
 
 body {
     background: #f1aba9;
-    font-family: var(--font-sans);
+    @apply font-sans;
 }

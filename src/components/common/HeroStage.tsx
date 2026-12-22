@@ -2,11 +2,12 @@
 
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
+import dynamic from "next/dynamic";
 import { useRef } from "react";
 
 gsap.registerPlugin(useGSAP);
 
-// const ProductCan = dynamic(() => import("./ProductCan"), { ssr: false });
+const ProductCan = dynamic(() => import("./ProductCan"), { ssr: false });
 
 const facts = [
     {
@@ -75,7 +76,7 @@ export default function HeroStage() {
             </svg>
 
             <div className="absolute inset-x-[15%] inset-y-0">
-                {/* <ProductCan /> */}
+                <ProductCan />
             </div>
 
             <ul>
@@ -83,7 +84,7 @@ export default function HeroStage() {
                     <li
                         key={fact.text}
                         data-fact
-                        className={`absolute w-[19%] ${fact.position}`}
+                        className={`absolute w-[18%] ${fact.position}`}
                     >
                         <div className="flex aspect-square flex-col items-center justify-center rounded-full bg-[#E6EEDF] text-primary transition-transform duration-500 ease-[cubic-bezier(0.34,1.56,0.64,1)] hover:-rotate-8 hover:scale-105">
                             <span className="text-xl font-bold leading-none sm:text-3xl">

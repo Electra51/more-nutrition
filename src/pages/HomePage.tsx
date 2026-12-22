@@ -58,11 +58,11 @@ const HomePage = () => {
                     <HeroStage />
 
                     <div className="mx-auto max-w-md pb-10 text-center">
-                        <h1 className="text-5xl font-extrabold uppercase leading-[0.9] text-primary md:text-6xl xl:text-7xl">
+                        <h1 className="text-5xl font-extrabold uppercase leading-[0.9] text-primary md:text-6xl xl:text-8xl">
                             <span className="block text-white">Matcha</span>
                             meets protein
                         </h1>
-                        <p className="mt-5 text-base text-primary md:text-lg">
+                        <p className="mt-5 text-base text-primary md:text-lg xl:text-2xl">
                             Our More Protein Iced Matcha Latte blends matcha
                             with protein and glucomannan, a natural fiber that
                             supports weight loss.
@@ -83,7 +83,7 @@ const HomePage = () => {
                     You deserve the best.
                     <br />
                     You deserve More:
-                    <span className="block text-[#8DB46F]">
+                    <span className="block text-primary">
                         Iced Matcha Latte.
                     </span>
                 </h2>

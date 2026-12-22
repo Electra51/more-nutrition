@@ -45,18 +45,18 @@ export default function CurvedMarquee() {
             <svg
                 aria-hidden="true"
                 viewBox="0 0 1440 320"
-                className="-ml-[50%] block w-[200%] md:ml-0 md:w-full"
+                className="ml-[-50%] block w-[200%] md:ml-0 md:w-full"
             >
-                <path d={`${CURVE} V 320 H -100 Z`} fill="#E6EEDF" />
+                <path d={`${CURVE} V 390 H -100 Z`} fill="#E6EEDF" />
                 <path
                     id="match-curve"
                     d={CURVE}
                     fill="none"
-                    stroke="#234B1F"
+                    stroke="#320008"
                     strokeWidth="120"
                 />
                 <text
-                    fill="#C5DDB3"
+                    fill="#ffffff"
                     fontSize="76"
                     fontWeight="800"
                     dominantBaseline="central"
